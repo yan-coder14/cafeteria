@@ -1,0 +1,14 @@
+[
+  { "id": 1, "nombre": "Espresso", "descripcion": "Corto e intenso.", "precio": 1.5,
+    "capas": { "cafe": 35 } },
+  { "id": 2, "nombre": "Americano", "descripcion": "Espresso alargado con agua caliente.", "precio": 1.8,
+    "capas": { "cafe": 30, "agua": 55 } },
+  { "id": 3, "nombre": "Cortado", "descripcion": "Mitad café, mitad leche.", "precio": 1.9,
+    "capas": { "cafe": 30, "leche": 30 } },
+  { "id": 4, "nombre": "Café con leche", "descripcion": "Suave, con mucha leche caliente.", "precio": 2.2,
+    "capas": { "cafe": 28, "leche": 52, "espuma": 8 } },
+  { "id": 5, "nombre": "Capuchino", "descripcion": "Con una capa gruesa de espuma.", "precio": 2.6,
+    "capas": { "cafe": 28, "leche": 30, "espuma": 32 } },
+  { "id": 6, "nombre": "Moca", "descripcion": "Con chocolate, leche y espuma.", "precio": 3,
+    "capas": { "chocolate": 16, "cafe": 26, "leche": 34, "espuma": 14 } }
+]

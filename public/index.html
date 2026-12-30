@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cafetería | Pide tu café</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <p class="marca">Cafetería</p>
+    <h1>Pide tu café</h1>
+    <p>Pasa a recogerlo o te lo llevamos a casa.</p>
+  </header>
+
+  <main class="contenido">
+    <section aria-labelledby="titulo-menu">
+      <h2 id="titulo-menu">Cafés</h2>
+      <!-- app.js rellena esta lista -->
+      <ul id="menu" class="menu"></ul>
+    </section>
+
+    <section id="pedido" class="pedido" aria-labelledby="titulo-pedido">
+      <div id="zona-pedido">
+        <h2 id="titulo-pedido">Tu pedido</h2>
+        <p id="carrito-vacio">Todavía no has añadido ningún café.</p>
+        <ul id="carrito" class="carrito"></ul>
+        <p class="total"><span>Total</span> <strong id="total"></strong></p>
+
+        <form id="formulario">
+          <fieldset class="entrega">
+            <legend>¿Cómo lo quieres?</legend>
+            <label><input type="radio" name="entrega" value="recoger" checked> <span>Recoger</span></label>
+            <label><input type="radio" name="entrega" value="domicilio"> <span>A domicilio</span></label>
+          </fieldset>
+
+          <!-- Solo se muestra al elegir "A domicilio" -->
+          <fieldset id="datos-domicilio" hidden disabled>
+            <label class="campo">Dirección
+              <input name="direccion" autocomplete="street-address" maxlength="200" placeholder="Calle, número, piso y ciudad" required>
+            </label>
+            <label class="campo">Indicaciones (opcional)
+              <input name="indicaciones" maxlength="200" placeholder="Timbre, portal, referencias…">
+            </label>
+          </fieldset>
+
+          <label class="campo">Nombre
+            <input name="nombre" autocomplete="name" maxlength="200" required>
+          </label>
+          <label class="campo">Teléfono
+            <input name="telefono" type="tel" autocomplete="tel" maxlength="200" required>
+          </label>
+
+          <p id="error" class="error" role="alert"></p>
+          <button id="enviar" class="boton-principal" disabled>Hacer pedido</button>
+          <p class="nota">Pagas al recibir tu pedido.</p>
+        </form>
+      </div>
+
+      <!-- Se muestra cuando el pedido se ha enviado -->
+      <div id="confirmacion" tabindex="-1" hidden>
+        <h2 id="confirmacion-titulo"></h2>
+        <p id="confirmacion-texto"></p>
+        <button id="nuevo-pedido" class="boton-principal" type="button">Hacer otro pedido</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Acceso rápido al pedido en el móvil -->
+  <a id="barra-movil" class="barra-movil" href="#pedido" hidden></a>
+
+  <script src="app.js"></script>
+</body>
+</html>
